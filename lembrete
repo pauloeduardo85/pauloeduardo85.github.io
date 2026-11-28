@@ -10,14 +10,6 @@ sudo mkswap /swapfile
 --- conectar wifi cli ---
 nmcli device wifi list
 nmcli device wifi connect "YOUR_SSID" password "YOUR_PASSWORD"
-----------------------------------------
-LAB MARTINS PINTO
-P94866 9FQNT
----------------------------------------
-LAB UNIMED
-05236585406 Não sabemos
----------------------------------------
-Solicitação de Serviço 2026SS/0000937255 criada com sucesso. 
 ---------------------------------------
 sudo rmmod kvm_intel
 ---------------------------------------
