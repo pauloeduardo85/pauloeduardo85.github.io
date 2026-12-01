@@ -15,6 +15,3 @@ sudo rmmod kvm_intel
 ---------------------------------------
 while true; do bash curlbrb.sh; sleep 600; done
 ---------------------------------------
-https://neo4j.com/docs/getting-started/cypher/
-:use system
-CREATE OR REPLACE DATABASE neo4j;
